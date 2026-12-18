@@ -1,0 +1,41 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Case study: AI ticket quality analytics on HaloPSA | Mark Putiyon</title>
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/png" href="/favicon-32.png" sizes="32x32">
+<meta name="description" content="As CTO of Technology Innovation Partners, Mark Putiyon built an AI quality layer on HaloPSA that has scored 7,992 closed tickets, giving leadership a quality view alongside volume and SLA reporting.">
+<link rel="canonical" href="https://mark.putiyon.net/case-study-psa-reporting">
+<meta property="og:url" content="https://mark.putiyon.net/case-study-psa-reporting"><meta property="og:type" content="article"><meta property="og:title" content="Case study: AI ticket quality analytics on HaloPSA | Mark Putiyon"><meta property="og:description" content="As CTO of Technology Innovation Partners, Mark Putiyon built an AI quality layer on HaloPSA that has scored 7,992 closed tickets, giving leadership a quality view alongside volume and SLA reporting.">
+<style>
+:root{--bg:#0b1220;--card:#121b2e;--ink:#e6ebf5;--mut:#9aa7bf;--acc:#3ea6ff}
+*{box-sizing:border-box}body{margin:0;font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink)}
+a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
+section{max-width:960px;margin:auto;padding:44px 20px}h1{font-size:clamp(30px,5vw,46px);line-height:1.12;margin:0 0 14px}h2{font-size:26px;margin:0 0 16px}h3{margin:0 0 6px;font-size:18px}
+.nb{position:sticky;top:0;z-index:50;background:#0f1a30;border-bottom:1px solid #2a3a5c}.nb div{max-width:960px;margin:auto;padding:12px 20px;display:flex;align-items:center;gap:16px}.brand{font-size:20px;font-weight:800;color:#fff;margin-right:auto}.brand span{color:var(--acc)}.brand:hover{text-decoration:none}
+.cta{background:#f5b301;color:#111;font-weight:700;padding:8px 16px;border-radius:999px}.cta:hover{background:#ffc93a;text-decoration:none}
+.eb{font-size:14px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:#f5b301;margin:0 0 8px}.lead{color:var(--mut);font-size:19px;max-width:760px}
+.btn{display:inline-block;padding:12px 20px;border-radius:8px;background:#f5b301;color:#111;font-weight:700;margin:8px 10px 0 0}.btn:hover{background:#ffc93a;text-decoration:none}.btn.o{background:none;border:1px solid var(--acc);color:var(--acc)}.btn.o:hover{background:#13213d}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}.card{background:var(--card);border:1px solid #1e2a44;border-radius:12px;padding:20px}.card p,.card li{color:var(--mut)}.card ul{padding-left:20px;margin:8px 0 0}.card li::marker{color:var(--acc)}
+.prose p{color:var(--mut);max-width:760px;margin:0 0 14px}.prose p:last-child{margin-bottom:0}
+.stat b{display:block;font-size:28px;line-height:1.15;color:#fff;margin:0 0 6px}.stat span{color:var(--mut);font-size:14px}
+.final{background:linear-gradient(160deg,#13213d,#0e1830);border:1px solid #2a3a5c;border-radius:14px;padding:28px}.final p{color:var(--mut);max-width:680px}
+.note{color:var(--mut);font-size:14px;margin:10px 0 0}
+footer{text-align:center;color:var(--mut);padding:30px;font-size:14px;border-top:1px solid #1e2a44}
+</style>
+<script defer src="/_vercel/insights/script.js"></script>
+</head><body>
+<div class="nb"><div><a class="brand" href="/">Mark <span>Putiyon</span></a><a class="cta" href="https://bookings.cloud.microsoft/bookwithme/user/f2b65b704f184eaf85c317f562f83a2d@tipinc.ai/meetingtype/7HslqJiMyUCT9yxVb7Q6YA2?anonymous&amp;ismsaljsauthenabled" target="_blank" rel="noopener">Book a call</a></div></div>
+<section><p class="eb">Case study · Technology Innovation Partners</p><h1>Case study: AI ticket quality analytics on HaloPSA</h1><p class="lead">A consistent way to judge service-desk quality, not just volume and SLA, built as CTO of a managed IT and cybersecurity provider.</p>
+<a class="btn" href="https://bookings.cloud.microsoft/bookwithme/user/f2b65b704f184eaf85c317f562f83a2d@tipinc.ai/meetingtype/7HslqJiMyUCT9yxVb7Q6YA2?anonymous&amp;ismsaljsauthenabled" target="_blank" rel="noopener">Book a 30-minute intro call →</a></section>
+<section class="prose"><h2>Situation</h2><p>Technology Innovation Partners (TIP) is a managed IT and cybersecurity provider serving organizations from 5 to 3,000 users. The service desk runs on HaloPSA, so leadership already had a clear view of ticket volume and SLA performance.</p><p>What was missing was a consistent way to judge ticket quality: whether issues were actually resolved on the first pass, how clearly technicians communicated with customers, whether the solution itself was sound, and whether the work was documented well enough for the next person who opened the ticket.</p></section>
+<section><h2>What I built</h2><div class="card prose"><p>As Chief Technology Officer of TIP, I built an AI quality layer on the HaloPSA service desk. It reads closed-ticket threads and scores each one on first-call resolution, customer communication, solution quality and documentation.</p><p>The work is part of a phased &ldquo;AI for the Engineering Desk&rdquo; program. It is gated by a Phase 0 that sets approved AI access, data rules and scoped credentials before the scoring layer runs against real tickets.</p></div></section>
+<section><h2>Results</h2><div class="grid">
+<div class="card stat"><b>7,992</b><span>closed tickets scored by the AI quality layer</span></div>
+<div class="card stat"><b>1,318</b><span>tickets handled in a recent 90-day period</span></div>
+<div class="card stat"><b>79.7%</b><span>closed at the first tier</span></div>
+<div class="card stat"><b>79.1%</b><span>inside the resolution SLA</span></div>
+<div class="card stat"><b>~1.4 hours</b><span>median first response, same 90-day period</span></div>
+</div><p class="note">The scoring layer gives leadership a quality view alongside the volume and SLA reporting they already had.</p></section>
+<section class="prose"><h2>What it means for your company</h2><p>A CTO&#x27;s job is to align technology with the company&#x27;s goals and make it a customer-experience differentiator, not just keep the tools running. Ticket volume and SLA tell you how busy the desk is. Quality scoring tells you how the customer actually experienced the work.</p><p>That is the same judgment I bring as a CTO and AI transformation leader: I understand the business stack, not just the tech stack. Before AI touches production data, the access, the rules and the credentials have to be in place. Then the system has to give leadership a view they can act on.</p><p>If your company needs a consistent way to judge the quality of a process, not only the volume, this is the kind of work I do.</p></section>
+<section><div class="final"><h2>Let&#x27;s talk about your priorities</h2><p>Book a 30-minute intro call.</p>
+<a class="btn" href="https://bookings.cloud.microsoft/bookwithme/user/f2b65b704f184eaf85c317f562f83a2d@tipinc.ai/meetingtype/7HslqJiMyUCT9yxVb7Q6YA2?anonymous&amp;ismsaljsauthenabled" target="_blank" rel="noopener">Book a 30-minute intro call →</a>
+<p style="margin-top:14px;font-size:14px">Or call <a href="tel:+17039064951">703-906-4951</a> · <a href="mailto:mark@putiyon.com">mark@putiyon.com</a></p></div></section>
+<footer><a href="/">mark.putiyon.net</a> · © 2026 Mark Putiyon</footer></body></html>
